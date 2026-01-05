@@ -19,8 +19,8 @@ const winPatterns = [
 ];
 
 submitBtn.addEventListener('click', () => {
-  player1 = document.getElementById('player-1').value;
-  player2 = document.getElementById('player-2').value;
+  player1 = document.getElementById('player1').value;
+  player2 = document.getElementById('player2').value;
 
   if (player1 === '' || player2 === '') {
     alert('Please enter both player names');
@@ -41,7 +41,7 @@ cells.forEach((cell, index) => {
     board[index] = currentSymbol;
 
     if (checkWinner()) {
-      messageDiv.textContent = `${currentPlayer}, congratulations you won!`;
+      messageDiv.textContent = `${currentPlayer} congratulations you won!`;
       gameOver = true;
       return;
     }
