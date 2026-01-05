@@ -1,1 +1,52 @@
 /*  your css code here. If applicable */
+.container {
+  width: 400px;
+  margin: 40px auto;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #000;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #000;
+  background: #fff;
+  cursor: pointer;
+  font-size: 16px;
+}
+.message {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+.cell {
+  width: 120px;
+  height: 120px;
+  border: 2px solid #000;
+  background: pink;
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.winner {
+  background: purple;
+  color: white;
+}
